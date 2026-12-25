@@ -286,9 +286,13 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
 <section class="section" id="calculator"><div class="wrap">
   <p class="section-kicker">Interactive planner</p>
   <h2>Tampa trip cost planner: Robotaxi vs. Uber/Lyft vs. owning a car</h2>
-  <p class="sub">Pick a Tampa trip, set how often you make it, and compare rough yearly costs. <strong>These are planning estimates only, not official Tesla, Uber, or Lyft fares.</strong> Every rate below is an editable assumption, so you can plug in prices you actually see in each app.</p>
+  <p class="sub">Pick a Tampa trip to estimate a <strong>single ride</strong> right away, or switch to <strong>Full year</strong> to compare against owning a car. <strong>These are planning estimates only, not official Tesla, Uber, or Lyft fares.</strong> Every rate below is editable.</p>
   <div class="calc">
     <div class="panel">
+      <div class="presets" id="calc-mode" role="group" aria-label="Estimate timeframe" style="margin-bottom:.75rem;padding-bottom:.75rem;border-bottom:1px solid var(--line)">
+        <button type="button" class="chip" data-mode="single" aria-pressed="true">One trip</button>
+        <button type="button" class="chip" data-mode="year" aria-pressed="false">Full year</button>
+      </div>
       <div class="presets" id="presets" role="group" aria-label="Tampa trip presets">
         <button type="button" class="chip" data-miles="7" aria-pressed="true">TPA Airport run</button>
         <button type="button" class="chip" data-miles="4" aria-pressed="false">Downtown / Water Street night out</button>
@@ -297,7 +301,7 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
         <button type="button" class="chip" data-miles="24" aria-pressed="false">St. Pete / Clearwater beach trip</button>
       </div>
       <div class="field"><label for="miles">One-way trip distance <output id="miles-out" for="miles">7 mi</output></label><input type="range" id="miles" min="1" max="40" step="1" value="7"></div>
-      <div class="field"><label for="trips">One-way trips per week <output id="trips-out" for="trips">4</output></label><input type="range" id="trips" min="1" max="20" step="1" value="4"></div>
+      <div class="field" id="trips-field" hidden><label for="trips">One-way trips per week <output id="trips-out" for="trips">4</output></label><input type="range" id="trips" min="1" max="20" step="1" value="4"></div>
       <div class="assumptions">
         <h3>Editable assumptions</h3>
         <div class="field"><label for="r-base">Robotaxi base ($)</label><input type="number" id="r-base" min="0" step="0.25" value="3.00"></div>
@@ -310,9 +314,9 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
       <p class="note">Preset distances are round sample lengths for illustration, not measured routes. Default rates are placeholders for comparison, not quoted prices. The ownership figure spreads fixed costs such as payment, insurance, and depreciation across only the trips you enter, so it looks high for occasional riders and lower for people who drive daily.</p>
     </div>
     <div class="results" aria-live="polite">
-      <div class="result hl"><h3>Robotaxi (illustrative)</h3><div class="big" id="res-r-year">$0</div><div class="per"><span id="res-r-trip">$0</span> per one-way trip &middot; estimated per year</div><div class="rbar"><i id="bar-r"></i></div></div>
-      <div class="result"><h3>Uber / Lyft (illustrative)</h3><div class="big" id="res-u-year">$0</div><div class="per"><span id="res-u-trip">$0</span> per one-way trip &middot; estimated per year</div><div class="rbar"><i id="bar-u"></i></div></div>
-      <div class="result"><h3>Owning a car (illustrative share)</h3><div class="big" id="res-c-year">$0</div><div class="per"><span id="res-c-trip">$0</span> per one-way trip &middot; estimated per year</div><div class="rbar"><i id="bar-c"></i></div></div>
+      <div class="result hl"><h3>Robotaxi (illustrative)</h3><div class="big" id="res-r-year">$0</div><div class="per" id="res-r-sub"></div><div class="rbar"><i id="bar-r"></i></div></div>
+      <div class="result"><h3>Uber / Lyft (illustrative)</h3><div class="big" id="res-u-year">$0</div><div class="per" id="res-u-sub"></div><div class="rbar"><i id="bar-u"></i></div></div>
+      <div class="result"><h3 id="res-c-title">Driving your own car (illustrative)</h3><div class="big" id="res-c-year">$0</div><div class="per" id="res-c-sub"></div><div class="rbar"><i id="bar-c"></i></div></div>
       <p class="note" id="calc-summary"></p>
     </div>
   </div>
@@ -508,29 +512,57 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
 
   // Calculator
   var $=function(id){return document.getElementById(id);};
-  var miles=$("miles"), trips=$("trips");
+  var miles=$("miles"), trips=$("trips"), calcMode="single";
   function num(id){var v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:0;}
   function money(v){return "$"+Math.round(v).toLocaleString("en-US");}
+  function moneyExact(v){return "$"+v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
   function calc(){
     var mi=+miles.value, tw=+trips.value, perYear=tw*52;
     $("miles-out").textContent=mi+" mi";
     $("trips-out").textContent=tw;
     var rTrip=num("r-base")+num("r-mile")*mi;
     var uTrip=num("u-base")+num("u-mile")*mi;
-    var cYear=num("c-year")+num("c-mile")*mi*perYear;
-    var rYear=rTrip*perYear, uYear=uTrip*perYear;
-    var cTrip=cYear/perYear;
-    $("res-r-trip").textContent=money(rTrip); $("res-r-year").textContent=money(rYear);
-    $("res-u-trip").textContent=money(uTrip); $("res-u-year").textContent=money(uYear);
-    $("res-c-trip").textContent=money(cTrip); $("res-c-year").textContent=money(cYear);
-    var max=Math.max(rYear,uYear,cYear,1);
-    $("bar-r").style.width=(rYear/max*100)+"%";
-    $("bar-u").style.width=(uYear/max*100)+"%";
-    $("bar-c").style.width=(cYear/max*100)+"%";
-    $("calc-summary").textContent=tw+" one-way trips per week of "+mi+" miles is about "+perYear.toLocaleString("en-US")+" trips a year. Illustrative planning estimates only.";
+    if(calcMode==="single"){
+      var cDrive=num("c-mile")*mi;
+      $("res-r-year").textContent=moneyExact(rTrip);
+      $("res-r-sub").textContent="one-way · "+moneyExact(rTrip*2)+" round trip";
+      $("res-u-year").textContent=moneyExact(uTrip);
+      $("res-u-sub").textContent="one-way · "+moneyExact(uTrip*2)+" round trip";
+      $("res-c-title").textContent="Driving your own car (fuel/charging only)";
+      $("res-c-year").textContent=moneyExact(cDrive);
+      $("res-c-sub").textContent="one-way ("+moneyExact(cDrive*2)+" round trip) before parking, insurance & depreciation";
+      var maxS=Math.max(rTrip,uTrip,cDrive,1);
+      $("bar-r").style.width=(rTrip/maxS*100)+"%";
+      $("bar-u").style.width=(uTrip/maxS*100)+"%";
+      $("bar-c").style.width=(cDrive/maxS*100)+"%";
+      $("calc-summary").textContent="Single "+mi+"-mile one-way Tampa trip ("+(mi*2)+" miles round trip). Switch to Full year above to factor in annual car ownership costs. Illustrative planning estimates only.";
+    } else {
+      var cYear=num("c-year")+num("c-mile")*mi*perYear;
+      var rYear=rTrip*perYear, uYear=uTrip*perYear;
+      var cTrip=cYear/perYear;
+      $("res-r-year").textContent=money(rYear);
+      $("res-r-sub").textContent=moneyExact(rTrip)+" per one-way trip · estimated per year";
+      $("res-u-year").textContent=money(uYear);
+      $("res-u-sub").textContent=moneyExact(uTrip)+" per one-way trip · estimated per year";
+      $("res-c-title").textContent="Owning a car (illustrative share)";
+      $("res-c-year").textContent=money(cYear);
+      $("res-c-sub").textContent=moneyExact(cTrip)+" per one-way trip · estimated per year";
+      var maxY=Math.max(rYear,uYear,cYear,1);
+      $("bar-r").style.width=(rYear/maxY*100)+"%";
+      $("bar-u").style.width=(uYear/maxY*100)+"%";
+      $("bar-c").style.width=(cYear/maxY*100)+"%";
+      $("calc-summary").textContent=tw+" one-way trips per week of "+mi+" miles is about "+perYear.toLocaleString("en-US")+" trips a year. Illustrative planning estimates only.";
+    }
   }
   if(miles){
     ["miles","trips","r-base","r-mile","u-base","u-mile","c-year","c-mile"].forEach(function(id){$(id).addEventListener("input",calc);});
+    var modeBtns=document.querySelectorAll("#calc-mode .chip");
+    modeBtns.forEach(function(b){b.addEventListener("click",function(){
+      calcMode=b.getAttribute("data-mode");
+      modeBtns.forEach(function(o){o.setAttribute("aria-pressed", o===b?"true":"false");});
+      $("trips-field").hidden=(calcMode==="single");
+      calc();
+    });});
     var chips=document.querySelectorAll("#presets .chip");
     chips.forEach(function(c){c.addEventListener("click",function(){
       chips.forEach(function(o){o.setAttribute("aria-pressed","false");});
