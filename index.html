@@ -6,7 +6,7 @@
 <title>Florida Cyber Fleet, LLC | Tampa Bay Autonomous Fleet Hub</title>
 <meta name="description" content="Florida Cyber Fleet, LLC is an independent Tampa Bay fleet operator preparing for autonomous EV fleet operations. Tesla Robotaxi app links, Florida Robotaxi status, FSD safety data, a Tampa trip cost planner, local things to do, and a Tampa Bay traffic and crash corridor guide.">
 <link rel="canonical" href="https://flcyberfleet.com/">
-<meta name="theme-color" content="#070f1c">
+<meta name="theme-color" content="#f4f8fb">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Florida Cyber Fleet, LLC">
 <meta property="og:title" content="Florida Cyber Fleet, LLC | Tampa Bay Autonomous Fleet Hub">
@@ -14,136 +14,149 @@
 <meta property="og:url" content="https://flcyberfleet.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='1.5' y='1.5' width='45' height='45' rx='11' fill='%230b1626' stroke='%23c3cfdb' stroke-width='1.5'/%3E%3Cpath d='M10 31c6-1 9-4 12-9 3-5 7-8 16-8' fill='none' stroke='%2322d3ee' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M10 37c8-1 13-4 17-9 4-5 8-7 11-7' fill='none' stroke='%23c3cfdb' stroke-width='2' stroke-linecap='round' opacity='.8'/%3E%3Ccircle cx='38' cy='14' r='2.6' fill='%2322d3ee'/%3E%3C/svg%3E" type="image/svg+xml">
 <style>
-:root{--navy:#070f1c;--navy2:#0b1626;--slate:#111f33;--card:#0f1c2e;--line:rgba(195,207,219,.14);--silver:#c3cfdb;--silver2:#e6edf5;--muted:#93a4b8;--cyan:#22d3ee;--cyan2:#67e8f9;--amber:#fbbf24}
+:root{--bg:#ffffff;--mist:#f4f8fb;--ink:#0f1f33;--slate:#475569;--muted:#5b6b80;--line:#dbe6f0;--teal:#0284c7;--teal-d:#0369a1;--ocean:#0891b2;--cyan:#06b6d4;--navybar:#0b2540;--amber:#b45309;
+--navy:#ffffff;--navy2:#f4f8fb;--card:#ffffff;--silver:#475569;--silver2:#0f1f33;--cyan2:#0369a1}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--navy);color:var(--silver2);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;font-size:16px}
-a{color:var(--cyan2);text-decoration:none}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;font-size:16px}
+a{color:var(--teal-d);text-decoration:none}
 a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
 .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-.skip{position:absolute;left:-999px;top:0;background:var(--cyan);color:#04121c;padding:.5rem .8rem;z-index:20}
+.skip{position:absolute;left:-999px;top:0;background:var(--teal);color:#fff;padding:.5rem .8rem;z-index:20}
 .skip:focus{left:.5rem;top:.5rem}
 
 /* Ticker */
-.ticker{display:flex;align-items:stretch;background:#050b15;border-bottom:1px solid var(--line);font-size:.86rem;min-height:40px}
-.ticker-label{flex:none;display:flex;align-items:center;gap:.45rem;padding:0 .9rem;background:rgba(34,211,238,.1);color:var(--cyan2);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;border-right:1px solid var(--line);white-space:nowrap}
-.ticker-label::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+.ticker{display:flex;align-items:stretch;background:var(--navybar);border-bottom:1px solid #0b2540;font-size:.86rem;min-height:40px;color:#e6f6fd}
+.ticker-label{flex:none;display:flex;align-items:center;gap:.45rem;padding:0 .9rem;background:rgba(6,182,212,.18);color:#67e8f9;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;border-right:1px solid rgba(255,255,255,.12);white-space:nowrap}
+.ticker-label::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:#22d3ee;box-shadow:0 0 0 3px rgba(34,211,238,.25)}
 .ticker-viewport{flex:1;overflow:hidden;position:relative;display:flex;align-items:center}
 .ticker-track{display:flex;gap:2.5rem;white-space:nowrap;padding-left:1rem;will-change:transform;animation:scroll 70s linear infinite}
 .ticker-viewport:hover .ticker-track,.ticker-viewport:focus-within .ticker-track{animation-play-state:paused}
-.ticker-track span,.ticker-track a{color:var(--silver)}
-.ticker-track .st{color:var(--silver2)}
-.ticker-track .st b{color:var(--cyan2);font-weight:650}
-.ticker-track .dt{color:var(--muted);margin-right:.4rem}
-.ticker-track .sep{color:rgba(195,207,219,.35)}
+.ticker-track span,.ticker-track a{color:#dbeafe}
+.ticker-track a:hover{color:#fff}
+.ticker-track .st{color:#ffffff}
+.ticker-track .st b{color:#67e8f9;font-weight:650}
+.ticker-track .dt{color:#9fc3dc;margin-right:.4rem}
+.ticker-track .sep{color:rgba(255,255,255,.35)}
 .ticker-track .dup{display:contents}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.ticker-meta{flex:none;display:none;align-items:center;padding:0 .9rem;color:var(--muted);font-size:.76rem;border-left:1px solid var(--line);white-space:nowrap}
+.ticker-meta{flex:none;display:none;align-items:center;padding:0 .9rem;color:#9fc3dc;font-size:.76rem;border-left:1px solid rgba(255,255,255,.12);white-space:nowrap}
 
-.site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(7,15,28,.92);backdrop-filter:blur(8px)}
+.site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
-.brand{display:flex;align-items:center;gap:.75rem;color:var(--silver2)}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--ink)}
 .brand:hover{text-decoration:none}
 .brand .mark{flex:none}
 .brand-name{font-weight:650;letter-spacing:.01em;font-size:1.02rem;display:block;line-height:1.2}
 .brand-domain{display:block;font-size:.76rem;color:var(--muted);letter-spacing:.06em}
 .nav{display:none;gap:1.1rem;font-size:.9rem}
-.nav a{color:var(--silver)}
-.header-link{font-size:.9rem;color:var(--silver);white-space:nowrap}
+.nav a{color:#334155;font-weight:500}
+.nav a:hover{color:var(--teal-d)}
+.header-link{font-size:.9rem;color:var(--teal-d);white-space:nowrap;font-weight:600}
 
-.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 80% -10%,rgba(34,211,238,.16),transparent 60%),radial-gradient(800px 500px at 0% 110%,rgba(143,163,184,.10),transparent 60%),linear-gradient(180deg,#0a1526 0%,#070f1c 100%)}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(195,207,219,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(195,207,219,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 85%);-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),transparent 85%);pointer-events:none}
-.hero .wrap{position:relative;padding:3rem 0 3rem}
-.eyebrow{display:inline-flex;align-items:center;gap:.55rem;padding:.35rem .85rem;border:1px solid rgba(34,211,238,.35);border-radius:999px;background:rgba(34,211,238,.07);color:var(--cyan2);font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(34,211,238,.18)}
-h1{margin:1.2rem 0 .9rem;font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;letter-spacing:-.02em;font-weight:700;color:#f4f8fc}
-h1 span{background:linear-gradient(90deg,#e6edf5,#8fdff0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:44rem;margin:0 0 1.6rem;font-size:clamp(1.02rem,2.2vw,1.22rem);color:var(--silver)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 90% 0%,rgba(6,182,212,.16),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(251,191,36,.12),transparent 60%),linear-gradient(180deg,#eaf6fc 0%,#ffffff 100%)}
+.hero .wrap{position:relative;padding:2.5rem 0 2.75rem;display:grid;gap:2rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;padding:.35rem .85rem;border:1px solid rgba(2,132,199,.35);border-radius:999px;background:#ffffff;color:var(--teal-d);font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 1px 2px rgba(15,31,51,.05)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(6,182,212,.18)}
+h1{margin:1.2rem 0 .9rem;font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;letter-spacing:-.02em;font-weight:700;color:var(--ink)}
+h1 span{color:var(--teal-d)}
+.lead{max-width:44rem;margin:0 0 1.6rem;font-size:clamp(1.02rem,2.2vw,1.22rem);color:#334155}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.8rem 1.25rem;border-radius:10px;font-weight:650;font-size:.98rem;color:#04121c;background:linear-gradient(180deg,#67e8f9,#22d3ee);box-shadow:0 8px 24px rgba(34,211,238,.22),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer}
-.btn:hover{text-decoration:none;transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--silver2);border:1px solid rgba(195,207,219,.35);box-shadow:none}
-.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cyan2);outline-offset:3px}
-.hero-art{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.8rem 1.25rem;border-radius:10px;font-weight:650;font-size:.98rem;color:#ffffff;background:linear-gradient(180deg,#0284c7,#0369a1);box-shadow:0 8px 20px rgba(2,132,199,.25),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .15s ease,box-shadow .15s ease;border:0;cursor:pointer}
+.btn:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 12px 26px rgba(2,132,199,.32)}
+.btn.ghost{background:#ffffff;color:var(--teal-d);border:1.5px solid #9ccbe6;box-shadow:0 1px 2px rgba(15,31,51,.05)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .hero-links{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;margin-top:1.4rem;font-size:.9rem}
-.hero-links a{color:var(--silver)}
+.hero-links a{color:#334155}
 
-.section{padding:3rem 0 3.25rem;border-top:1px solid var(--line)}
-.section.alt{background:linear-gradient(180deg,rgba(11,22,38,.7),rgba(7,15,28,0))}
-.section-kicker{margin:0 0 .4rem;color:var(--cyan2);font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;color:#f4f8fc}
-.sub{margin:0 0 1.6rem;color:var(--silver);max-width:48rem}
+/* Photos */
+.photo{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#e6f1f8;box-shadow:0 18px 40px -18px rgba(15,31,51,.35),0 2px 6px rgba(15,31,51,.06)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:.75rem;bottom:.75rem;padding:.3rem .7rem;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);font-size:.8rem;font-weight:600;box-shadow:0 1px 3px rgba(15,31,51,.15)}
+.hero-photo{aspect-ratio:3/2}
+.photo-banner{margin:0 0 1.75rem;aspect-ratio:16/7}
+.photo-strip{display:grid;gap:1rem;grid-template-columns:1fr;margin:0 0 1.5rem}
+.photo-strip .photo{aspect-ratio:16/10}
+
+.section{padding:3rem 0 3.25rem;border-top:1px solid var(--line);background:var(--bg)}
+.section.alt{background:var(--mist)}
+.section-kicker{margin:0 0 .4rem;color:var(--ocean);font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;color:var(--ink)}
+.sub{margin:0 0 1.6rem;color:var(--slate);max-width:48rem}
 .cards{display:grid;gap:1rem;grid-template-columns:1fr}
-.card{position:relative;padding:1.4rem 1.3rem;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(17,31,51,.9),rgba(11,22,38,.9))}
-.card::before{content:"";position:absolute;left:1.3rem;right:1.3rem;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(34,211,238,.55),transparent)}
-.card h3{margin:0 0 .5rem;font-size:1.1rem;color:#f1f6fb}
-.card p{margin:0 0 .6rem;color:var(--silver);font-size:.97rem}
+.card{position:relative;padding:1.4rem 1.3rem;border:1px solid var(--line);border-radius:14px;background:#ffffff;box-shadow:0 1px 2px rgba(15,31,51,.04),0 8px 20px -14px rgba(15,31,51,.18)}
+.card::before{content:"";position:absolute;left:1.3rem;right:1.3rem;top:0;height:3px;border-radius:0 0 3px 3px;background:linear-gradient(90deg,#06b6d4,#0284c7)}
+.card h3{margin:0 0 .5rem;font-size:1.1rem;color:var(--ink)}
+.card p{margin:0 0 .6rem;color:var(--slate);font-size:.97rem}
 .card p:last-child{margin-bottom:0}
 .note{color:var(--muted);font-size:.86rem}
-.pill{display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(34,211,238,.4);color:var(--cyan2);background:rgba(34,211,238,.08)}
+.pill{display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(2,132,199,.35);color:var(--teal-d);background:#e6f4fb}
 .app-grid{display:grid;gap:1rem;grid-template-columns:1fr}
 .app{display:flex;flex-direction:column;gap:.6rem}
 .app .btn{align-self:flex-start;margin-top:auto}
-.callout{margin-top:1.25rem;padding:1rem 1.15rem;border-left:3px solid var(--cyan);background:rgba(34,211,238,.06);border-radius:0 10px 10px 0;color:var(--silver);font-size:.94rem}
+.callout{margin-top:1.25rem;padding:1rem 1.15rem;border-left:3px solid var(--teal);background:#eaf6fc;border-radius:0 10px 10px 0;color:#334155;font-size:.94rem}
 
 /* Safety */
 .safety-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:0 0 1.2rem}
-.stat{padding:.9rem .6rem;border:1px solid var(--line);border-radius:12px;text-align:center;background:rgba(17,31,51,.7)}
-.stat b{display:block;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--cyan2);line-height:1.1}
-.stat span{display:block;font-size:.78rem;color:var(--silver);margin-top:.25rem}
-.chart{padding:1.2rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:rgba(11,22,38,.8)}
-.chart h3{margin:0 0 .2rem;font-size:1.02rem;color:#f1f6fb}
+.stat{padding:.9rem .6rem;border:1px solid var(--line);border-radius:12px;text-align:center;background:#ffffff;box-shadow:0 1px 2px rgba(15,31,51,.04)}
+.stat b{display:block;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--teal-d);line-height:1.1}
+.stat span{display:block;font-size:.78rem;color:var(--slate);margin-top:.25rem}
+.chart{padding:1.2rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:#ffffff;box-shadow:0 1px 2px rgba(15,31,51,.04),0 8px 20px -14px rgba(15,31,51,.18)}
+.chart h3{margin:0 0 .2rem;font-size:1.02rem;color:var(--ink)}
 .chart .note{margin:0 0 1rem}
 .bar-row{margin:0 0 .9rem}
-.bar-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;color:var(--silver);margin-bottom:.3rem}
-.bar-head b{color:var(--silver2);font-variant-numeric:tabular-nums;white-space:nowrap}
-.bar{height:14px;border-radius:999px;background:rgba(195,207,219,.08);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#8fa3b8,#c3cfdb)}
-.bar i.hl{background:linear-gradient(90deg,#0891b2,#67e8f9)}
+.bar-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;color:var(--slate);margin-bottom:.3rem}
+.bar-head b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:14px;border-radius:999px;background:#e6eef5;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#94a3b8,#cbd5e1)}
+.bar i.hl{background:linear-gradient(90deg,#0284c7,#06b6d4)}
 .minor{margin-top:1rem}
-.minor summary{cursor:pointer;color:var(--cyan2);font-size:.92rem}
+.minor summary{cursor:pointer;color:var(--teal-d);font-size:.92rem;font-weight:600}
 
 /* Calculator */
 .calc{display:grid;gap:1.25rem;grid-template-columns:1fr}
-.panel{padding:1.25rem 1.15rem;border:1px solid var(--line);border-radius:14px;background:rgba(11,22,38,.8)}
+.panel{padding:1.25rem 1.15rem;border:1px solid var(--line);border-radius:14px;background:#ffffff;box-shadow:0 1px 2px rgba(15,31,51,.04),0 8px 20px -14px rgba(15,31,51,.18)}
 .presets{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem}
-.chip{padding:.45rem .8rem;border-radius:999px;border:1px solid rgba(195,207,219,.28);background:rgba(195,207,219,.04);color:var(--silver);font-size:.86rem;cursor:pointer}
-.chip[aria-pressed="true"]{border-color:var(--cyan);color:#04121c;background:var(--cyan);font-weight:650}
+.chip{padding:.45rem .8rem;border-radius:999px;border:1px solid #c9d9e6;background:#ffffff;color:#334155;font-size:.86rem;cursor:pointer}
+.chip:hover{border-color:var(--teal)}
+.chip[aria-pressed="true"]{border-color:var(--teal);color:#ffffff;background:var(--teal);font-weight:650}
 .field{margin:0 0 1rem}
-.field label{display:flex;justify-content:space-between;gap:.6rem;font-size:.9rem;color:var(--silver);margin-bottom:.3rem}
-.field label output{color:var(--cyan2);font-weight:650;font-variant-numeric:tabular-nums}
-.field input[type=range]{width:100%;accent-color:#22d3ee}
-.field input[type=number]{width:100%;padding:.5rem .6rem;border-radius:8px;border:1px solid rgba(195,207,219,.25);background:#0a1424;color:var(--silver2);font-size:.95rem}
+.field label{display:flex;justify-content:space-between;gap:.6rem;font-size:.9rem;color:var(--slate);margin-bottom:.3rem}
+.field label output{color:var(--teal-d);font-weight:650;font-variant-numeric:tabular-nums}
+.field input[type=range]{width:100%;accent-color:#0284c7}
+.field input[type=number]{width:100%;padding:.5rem .6rem;border-radius:8px;border:1px solid #c9d9e6;background:#ffffff;color:var(--ink);font-size:.95rem}
 .assumptions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem .8rem}
-.assumptions h3{grid-column:1/-1;margin:.4rem 0 0;font-size:.95rem;color:#f1f6fb}
+.assumptions h3{grid-column:1/-1;margin:.4rem 0 0;font-size:.95rem;color:var(--ink)}
 .results{display:grid;gap:.8rem}
-.result{padding:1rem 1.05rem;border:1px solid var(--line);border-radius:12px;background:rgba(17,31,51,.7)}
-.result.hl{border-color:rgba(34,211,238,.45);background:rgba(34,211,238,.07)}
-.result h3{margin:0;font-size:.95rem;color:var(--silver)}
-.result .big{font-size:1.7rem;font-weight:700;color:#f4f8fc;font-variant-numeric:tabular-nums;line-height:1.2}
+.result{padding:1rem 1.05rem;border:1px solid var(--line);border-radius:12px;background:#ffffff}
+.result.hl{border-color:#7cc4e8;background:#eaf6fc}
+.result h3{margin:0;font-size:.95rem;color:var(--slate)}
+.result .big{font-size:1.7rem;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.2}
 .result .per{font-size:.84rem;color:var(--muted)}
-.result .rbar{height:8px;border-radius:999px;background:rgba(195,207,219,.08);margin-top:.55rem;overflow:hidden}
-.result .rbar i{display:block;height:100%;background:linear-gradient(90deg,#8fa3b8,#c3cfdb)}
-.result.hl .rbar i{background:linear-gradient(90deg,#0891b2,#67e8f9)}
+.result .rbar{height:8px;border-radius:999px;background:#e6eef5;margin-top:.55rem;overflow:hidden}
+.result .rbar i{display:block;height:100%;background:linear-gradient(90deg,#94a3b8,#cbd5e1)}
+.result.hl .rbar i{background:linear-gradient(90deg,#0284c7,#06b6d4)}
 
 /* Map */
 .map-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
-.map-box{border:1px solid var(--line);border-radius:14px;background:radial-gradient(600px 400px at 60% 40%,rgba(34,211,238,.08),transparent 70%),#081222;padding:.5rem;overflow:hidden}
-.map-box svg{display:block;width:100%;height:auto}
+.map-box{border:1px solid var(--line);border-radius:14px;background:#ffffff;padding:.5rem;overflow:hidden;box-shadow:0 1px 2px rgba(15,31,51,.04)}
+.map-box svg{display:block;width:100%;height:auto;border-radius:10px}
 .legend{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
-.legend li{display:flex;gap:.7rem;align-items:flex-start;color:var(--silver);font-size:.94rem}
-.legend .n{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;background:var(--cyan);color:#04121c}
+.legend li{display:flex;gap:.7rem;align-items:flex-start;color:var(--slate);font-size:.94rem}
+.legend strong{color:var(--ink)}
+.legend .n{flex:none;width:1.6rem;height:1.6rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;background:var(--teal);color:#ffffff}
 
 /* Guide */
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
 .spots{display:grid;gap:.9rem;grid-template-columns:1fr}
-.spot{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem 1.1rem 1.15rem;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,rgba(17,31,51,.85),rgba(11,22,38,.85))}
+.spot{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem 1.1rem 1.15rem;border:1px solid var(--line);border-radius:12px;background:#ffffff;box-shadow:0 1px 2px rgba(15,31,51,.04),0 8px 20px -14px rgba(15,31,51,.18)}
 .spot[hidden]{display:none}
-.spot .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan2);font-weight:650}
-.spot h3{margin:0;font-size:1.05rem;color:#f1f6fb}
-.spot p{margin:0;color:var(--silver);font-size:.93rem}
-.spot a{margin-top:auto;font-size:.9rem}
+.spot .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ocean);font-weight:700}
+.spot h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.spot p{margin:0;color:var(--slate);font-size:.93rem}
+.spot a{margin-top:auto;font-size:.9rem;font-weight:600}
 
 /* Corridors */
 .corridors{display:grid;gap:1rem;grid-template-columns:1fr}
@@ -152,37 +165,43 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
 .sources ul{margin:.3rem 0 0;padding-left:1.1rem}
 
 /* FAQ */
-.faq details{border:1px solid var(--line);border-radius:12px;background:rgba(11,22,38,.75);margin:0 0 .7rem;padding:0 1.1rem}
-.faq summary{cursor:pointer;padding:.95rem 0;font-weight:600;color:#f1f6fb}
-.faq details p{margin:0 0 1rem;color:var(--silver)}
+.faq details{border:1px solid var(--line);border-radius:12px;background:#ffffff;margin:0 0 .7rem;padding:0 1.1rem;box-shadow:0 1px 2px rgba(15,31,51,.04)}
+.faq summary{cursor:pointer;padding:.95rem 0;font-weight:600;color:var(--ink)}
+.faq details p{margin:0 0 1rem;color:var(--slate)}
 
-.contact{padding:0 0 3.5rem}
-.contact-box{display:flex;flex-direction:column;gap:1.1rem;padding:1.75rem 1.5rem;border-radius:16px;border:1px solid rgba(34,211,238,.25);background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(17,31,51,.6) 55%)}
+.contact{padding:3rem 0 3.5rem;background:var(--mist);border-top:1px solid var(--line)}
+.contact-box{display:flex;flex-direction:column;gap:1.1rem;padding:1.75rem 1.5rem;border-radius:16px;border:1px solid #bfe0f1;background:linear-gradient(135deg,#e6f6fc,#ffffff 60%);box-shadow:0 8px 24px -16px rgba(15,31,51,.25)}
 .contact-box h2{margin:0 0 .35rem}
-.contact-box p{margin:0;color:var(--silver);max-width:38rem}
-.site-footer{border-top:1px solid var(--line);background:#060d18;color:var(--muted);font-size:.88rem}
+.contact-box p{margin:0;color:var(--slate);max-width:38rem}
+.site-footer{border-top:1px solid var(--line);background:#eaf1f7;color:var(--slate);font-size:.88rem}
 .site-footer .wrap{padding:2rem 0 2.25rem}
 .disclaimer{margin:0 0 1rem;max-width:64rem}
 .footer-links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:0 0 1rem;padding:0;list-style:none}
-.footer-links a{color:var(--silver)}
+.footer-links a{color:var(--teal-d)}
+.credits{margin:0 0 1rem;font-size:.8rem;color:var(--muted);max-width:64rem}
+.credits strong{color:var(--slate)}
+.credits a{color:var(--teal-d);text-decoration:underline}
 .copy{margin:0;font-size:.82rem}
 
 @media (min-width:700px){
  .spots{grid-template-columns:repeat(2,1fr)}
  .app-grid{grid-template-columns:repeat(2,1fr)}
  .ticker-meta{display:flex}
+ .photo-strip{grid-template-columns:repeat(2,1fr)}
 }
 @media (min-width:900px){
  .nav{display:flex}
  .cards,.corridors{grid-template-columns:repeat(3,1fr);gap:1.25rem}
  .spots{grid-template-columns:repeat(3,1fr)}
  .app-grid{grid-template-columns:repeat(4,1fr)}
- .hero .wrap{padding:4.5rem 0 4.25rem;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:2rem}
- .hero-art{display:block;justify-self:end}
+ .hero .wrap{padding:4rem 0 4rem;grid-template-columns:1.05fr .95fr;align-items:center;gap:2.5rem}
  .safety-grid,.calc{grid-template-columns:1fr 1fr}
  .map-grid{grid-template-columns:1.5fr 1fr;align-items:center}
  .contact-box{flex-direction:row;align-items:center;justify-content:space-between;padding:2.25rem}
  .corridors{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:899px){
+ .photo-banner{aspect-ratio:16/9}
 }
 @media (prefers-reduced-motion:reduce){
  .ticker-track .dup{display:none!important}
@@ -190,7 +209,6 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
  html{scroll-behavior:auto}
  .ticker-track{animation:none;white-space:normal;flex-wrap:wrap;gap:.3rem 1.2rem;padding:.4rem 1rem}
  .ticker-viewport{overflow:visible}
- 
 }
 </style>
 </head>
@@ -230,7 +248,10 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
     </div>
     <div class="hero-links"><a href="#safety">FSD safety tracker</a><a href="#map">Tampa Bay map</a><a href="#guide">Things to do</a><a href="#roads">Traffic &amp; crash corridors</a><a href="#partners">Insurers &amp; depot partners</a></div>
   </div>
-  <svg class="hero-art" viewBox="0 0 300 300" width="280" height="280" aria-hidden="true" focusable="false"><defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6edf5" stop-opacity=".7"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".25"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#22d3ee" stop-opacity=".28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="150" r="140" fill="url(#glow)"/><circle cx="150" cy="150" r="118" fill="none" stroke="url(#ring)" stroke-width="1.2"/><circle cx="150" cy="150" r="88" fill="none" stroke="#c3cfdb" stroke-opacity=".18" stroke-dasharray="3 7"/><path d="M52 196c40-6 62-26 82-60 20-34 48-54 112-56" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><path d="M56 228c52-8 84-28 110-62 26-34 52-46 80-48" fill="none" stroke="#c3cfdb" stroke-opacity=".75" stroke-width="2.2" stroke-linecap="round"/><path d="M70 252c60-10 100-30 130-66" fill="none" stroke="#c3cfdb" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/><circle cx="246" cy="80" r="6" fill="#22d3ee"/><circle cx="246" cy="80" r="12" fill="none" stroke="#22d3ee" stroke-opacity=".4"/></svg>
+  <figure class="photo hero-photo">
+    <img src="/assets/img/tesla-cybercab.webp" width="1500" height="1000" alt="A gold Tesla Cybercab driving down a sunny street in San Francisco" fetchpriority="high" decoding="async">
+    <figcaption>Tesla Cybercab</figcaption>
+  </figure>
 </div></section>
 
 <section class="section" id="ride"><div class="wrap">
@@ -275,7 +296,7 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
       </details>
     </div>
     <div>
-      <h3 style="margin-top:0;color:#f1f6fb">What this means, in plain English</h3>
+      <h3 style="margin-top:0;color:#0f1f33">What this means, in plain English</h3>
       <p style="color:var(--silver)">In Tesla&rsquo;s data, vehicles driving with FSD (Supervised) went about <strong>6.0 million miles</strong> between major collisions, compared with about <strong>660,000 miles</strong> for Tesla&rsquo;s estimate of the average U.S. vehicle. That is roughly nine times farther between major collisions. Teslas driven manually with modern active safety features such as automatic emergency braking went about 2.0 million miles between major collisions.</p>
       <p style="color:var(--silver)"><strong>Important context:</strong> FSD (Supervised) requires an attentive driver who is ready to take over, so these figures describe supervised use, not unsupervised Robotaxi driving. Tesla counts every qualifying collision regardless of fault, and counts a collision as FSD-related if FSD was on at any point in the five seconds before impact. The U.S. average is Tesla&rsquo;s own estimate built from federal mileage data (FHWA) and NHTSA crash data, and Tesla&rsquo;s figures are not independently audited.</p>
       <p class="note">Sources: <a href="https://www.tesla.com/VehicleSafetyReport" target="_blank" rel="noopener">Tesla FSD (Supervised) Vehicle Safety Report</a>. Mileage figures as reported from that page on October 27, 2026 by <a href="https://www.tesla-mag.com/en/tesla-fsd-safety-report-major-collision-6-million-miles/" target="_blank" rel="noopener">Tesla Mag</a>, <a href="https://driveteslacanada.ca/news/tesla-fsd-safety-report-major-collisions-6-million-miles/" target="_blank" rel="noopener">Drive Tesla Canada</a>, and <a href="https://teslanorth.com/2026/10/27/fsd-supervised-6-million-miles-collision/" target="_blank" rel="noopener">TeslaNorth</a>. Checked December 25, 2026, when the Tesla page still showed 9&times;, 7&times;, and 6&times;.</p>
@@ -326,42 +347,46 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
   <p class="section-kicker">Tampa Bay</p>
   <h2>Coverage focus &amp; hotspot map</h2>
   <p class="sub">An illustrated guide to the Tampa Bay places Florida Cyber Fleet, LLC is focused on. It is not a Tesla service-area map. Tesla shows its current Robotaxi service area only inside the Robotaxi app.</p>
+  <figure class="photo photo-banner">
+    <img src="/assets/img/tampa-skyline-riverwalk.webp" width="1600" height="919" alt="Downtown Tampa skyline and the Hillsborough River waterfront under a bright blue sky" loading="lazy" decoding="async">
+    <figcaption>Downtown Tampa skyline &amp; riverfront</figcaption>
+  </figure>
   <div class="map-grid">
     <div class="map-box">
       <svg viewBox="0 0 720 520" role="img" aria-labelledby="map-title map-desc">
         <title id="map-title">Illustrated map of Tampa Bay hotspots</title>
         <desc id="map-desc">Schematic of Tampa Bay showing Clearwater, St. Petersburg, the Howard Frankland Bridge, Tampa International Airport, Westshore, South Tampa and Hyde Park, Bayshore, Downtown, Water Street and Channelside, Ybor City, and USF.</desc>
         <defs>
-          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a3d"/><stop offset="1" stop-color="#071a2a"/></linearGradient>
-          <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13263b"/><stop offset="1" stop-color="#0e1d30"/></linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6f5"/><stop offset="1" stop-color="#8fd3ec"/></linearGradient>
+          <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f7e9"/><stop offset="1" stop-color="#e3edd6"/></linearGradient>
         </defs>
         <rect width="720" height="520" fill="url(#water)"/>
         <!-- Pinellas peninsula -->
-        <path d="M0 0h190c18 40 10 90 22 130 10 36 30 60 34 96 4 40-16 70-30 104-16 40-10 120-6 190H0z" fill="url(#land)" stroke="rgba(195,207,219,.18)"/>
+        <path d="M0 0h190c18 40 10 90 22 130 10 36 30 60 34 96 4 40-16 70-30 104-16 40-10 120-6 190H0z" fill="url(#land)" stroke="#b9cdb0"/>
         <!-- Tampa peninsula -->
-        <path d="M720 0H470c-30 30-60 60-84 104-20 38-34 70-30 112 4 44 22 70 26 112 4 60-10 130-16 192h354z" fill="url(#land)" stroke="rgba(195,207,219,.18)"/>
+        <path d="M720 0H470c-30 30-60 60-84 104-20 38-34 70-30 112 4 44 22 70 26 112 4 60-10 130-16 192h354z" fill="url(#land)" stroke="#b9cdb0"/>
         <!-- Hillsborough river -->
-        <path d="M560 0c-10 50-30 80-40 120-8 34 6 60-6 92" stroke="#0b2a3d" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M560 0c-10 50-30 80-40 120-8 34 6 60-6 92" stroke="#8fd3ec" stroke-width="10" fill="none" stroke-linecap="round"/>
         <!-- Howard Frankland bridge -->
-        <path d="M236 250 L372 236" stroke="#c3cfdb" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        <path d="M236 250 L372 236" stroke="#64748b" stroke-width="5" stroke-linecap="round" opacity=".8"/>
         <path d="M236 256 L372 242" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
-        <text x="304" y="226" text-anchor="middle" fill="#c3cfdb" font-size="12" font-family="system-ui,sans-serif">Howard Frankland Bridge (I-275)</text>
-        <text x="300" y="420" text-anchor="middle" fill="rgba(103,232,249,.55)" font-size="15" letter-spacing="3" font-family="system-ui,sans-serif">TAMPA BAY</text>
-        <text x="80" y="470" fill="rgba(195,207,219,.45)" font-size="13" letter-spacing="2" font-family="system-ui,sans-serif">PINELLAS</text>
-        <text x="600" y="470" fill="rgba(195,207,219,.45)" font-size="13" letter-spacing="2" font-family="system-ui,sans-serif">HILLSBOROUGH</text>
-        <g font-family="system-ui,sans-serif" font-size="13" fill="#e6edf5">
-          <g transform="translate(118 150)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">7</text><text x="20" y="5">Clearwater</text></g>
-          <g transform="translate(150 350)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">8</text><text x="20" y="5">St. Petersburg</text></g>
-          <g transform="translate(420 150)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">1</text><text x="20" y="5">Tampa International Airport</text></g>
-          <g transform="translate(432 205)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">2</text><text x="20" y="5">Westshore</text></g>
-          <g transform="translate(520 118)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">9</text><text x="20" y="5">USF</text></g>
-          <g transform="translate(548 236)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">3</text><text x="20" y="5">Downtown</text></g>
-          <g transform="translate(640 222)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">6</text><text x="-20" y="5" text-anchor="end">Ybor City</text></g>
-          <g transform="translate(520 282)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">4</text><text x="20" y="5">Water Street / Channelside</text></g>
-          <g transform="translate(452 318)"><circle r="13" fill="#22d3ee"/><text text-anchor="middle" y="5" fill="#04121c" font-weight="700">5</text><text x="20" y="5">Hyde Park / SoHo</text></g>
-          <g transform="translate(430 380)"><circle r="9" fill="none" stroke="#67e8f9" stroke-width="2"/><text x="16" y="5" fill="#c3cfdb">Bayshore Boulevard</text></g>
+        <text x="304" y="226" text-anchor="middle" fill="#334155" font-size="12" font-family="system-ui,sans-serif">Howard Frankland Bridge (I-275)</text>
+        <text x="300" y="420" text-anchor="middle" fill="#0369a1" font-size="15" letter-spacing="3" font-family="system-ui,sans-serif">TAMPA BAY</text>
+        <text x="80" y="470" fill="#64748b" font-size="13" letter-spacing="2" font-family="system-ui,sans-serif">PINELLAS</text>
+        <text x="600" y="470" fill="#64748b" font-size="13" letter-spacing="2" font-family="system-ui,sans-serif">HILLSBOROUGH</text>
+        <g font-family="system-ui,sans-serif" font-size="13" fill="#0f1f33">
+          <g transform="translate(118 150)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">7</text><text x="20" y="5">Clearwater</text></g>
+          <g transform="translate(150 350)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">8</text><text x="20" y="5">St. Petersburg</text></g>
+          <g transform="translate(420 150)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">1</text><text x="20" y="5">Tampa International Airport</text></g>
+          <g transform="translate(432 205)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">2</text><text x="20" y="5">Westshore</text></g>
+          <g transform="translate(520 118)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">9</text><text x="20" y="5">USF</text></g>
+          <g transform="translate(548 236)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">3</text><text x="20" y="5">Downtown</text></g>
+          <g transform="translate(640 222)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">6</text><text x="-20" y="5" text-anchor="end">Ybor City</text></g>
+          <g transform="translate(520 282)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">4</text><text x="20" y="5">Water Street / Channelside</text></g>
+          <g transform="translate(452 318)"><circle r="13" fill="#0284c7"/><text text-anchor="middle" y="5" fill="#ffffff" font-weight="700">5</text><text x="20" y="5">Hyde Park / SoHo</text></g>
+          <g transform="translate(430 380)"><circle r="9" fill="none" stroke="#0891b2" stroke-width="2"/><text x="16" y="5" fill="#334155">Bayshore Boulevard</text></g>
         </g>
-        <text x="14" y="506" fill="rgba(195,207,219,.5)" font-size="11" font-family="system-ui,sans-serif">Illustration only, not to scale and not a service-area boundary.</text>
+        <text x="14" y="506" fill="#475569" font-size="11" font-family="system-ui,sans-serif">Illustration only, not to scale and not a service-area boundary.</text>
       </svg>
     </div>
     <ol class="legend">
@@ -382,6 +407,16 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
   <p class="section-kicker">Local guide</p>
   <h2>Fun things to do &amp; top eats in Tampa Bay</h2>
   <p class="sub">Well-known Tampa Bay attractions, restaurants, and waterfront spots. Each links to its official site for current hours and tickets.</p>
+  <div class="photo-strip">
+    <figure class="photo">
+      <img src="/assets/img/clearwater-beach.webp" width="1500" height="1120" alt="White sand, palm trees, and blue Gulf water at Clearwater Beach" loading="lazy" decoding="async">
+      <figcaption>Clearwater Beach &middot; Gulf Coast</figcaption>
+    </figure>
+    <figure class="photo">
+      <img src="/assets/img/ybor-city-7th-avenue.webp" width="1500" height="820" alt="Historic storefronts and covered sidewalks along 7th Avenue in Ybor City, Tampa" loading="lazy" decoding="async">
+      <figcaption>7th Avenue &middot; Ybor City</figcaption>
+    </figure>
+  </div>
   <div class="tabs" id="tabs" role="group" aria-label="Filter places">
     <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
     <button type="button" class="chip" data-cat="attractions" aria-pressed="false">Attractions</button>
@@ -418,6 +453,10 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
   <p class="section-kicker">Road safety guide</p>
   <h2>Tampa Bay heavy traffic &amp; high-crash corridors</h2>
   <p class="sub">Where congestion and serious crashes concentrate around Tampa, on the way to Orlando and the Gulf beaches. Figures below come from the cited sources; always check live conditions on FL511 before a trip.</p>
+  <figure class="photo photo-banner">
+    <img src="/assets/img/sunshine-skyway-bridge.webp" width="1600" height="900" alt="The Sunshine Skyway Bridge with its yellow cables spanning Tampa Bay under a clear blue sky" loading="lazy" decoding="async">
+    <figcaption>Sunshine Skyway Bridge &middot; Tampa Bay</figcaption>
+  </figure>
   <div class="corridors">
     <article class="card corr"><h3>I-275 / I-4 interchange <span class="pill">&ldquo;Malfunction Junction&rdquo;</span></h3><p>Downtown Tampa&rsquo;s interchange is locally nicknamed &ldquo;Malfunction Junction.&rdquo; FDOT is rebuilding it in a $227.5 million project that began in fall 2023 and is scheduled to finish in spring 2027, adding lanes in most directions and a flyover from I-275 southbound to I-4 eastbound. FDOT&rsquo;s stated aims include improving safety and operations at an interchange with frequent bumper-to-bumper traffic and long exit queues.</p><p class="note">Source: <a href="https://tampanewsroom.com/2026/06/30/tampa-i-275-i-4-interchange-project-passes-halfway-point-with-spring-2027-completion-date/" target="_blank" rel="noopener">Tampa Newsroom, June 30, 2026</a>, reporting on the FDOT project.</p></article>
     <article class="card corr"><h3>I-4 corridor: Tampa toward Orlando &amp; Disney</h3><p>I-4 is the main highway between Tampa and Orlando. A compilation of NHTSA Fatality Analysis Reporting System data counts 40 traffic deaths on I-4 within Hillsborough County over the last five years of federal data, and 152 deaths on I-4 statewide. Construction zones, freight traffic, and visitors unfamiliar with the road all add to the workload for any driver, human or automated.</p><p class="note">Source: <a href="https://crashdaily.com/most-dangerous-roads/tampa-bay/" target="_blank" rel="noopener">CrashDaily Tampa Bay</a> and <a href="https://crashdaily.com/roads/florida/i-4/" target="_blank" rel="noopener">CrashDaily I-4</a>, compiled from NHTSA FARS (latest year 2024).</p></article>
@@ -460,6 +499,7 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
 
 <footer class="site-footer"><div class="wrap">
   <p class="disclaimer">Florida Cyber Fleet, LLC is an independent pre-launch business based in Tampa Bay, Florida. It is not affiliated with, endorsed by, or sponsored by Tesla, Inc. or any vehicle manufacturer. Tesla, Robotaxi, Cybercab, and Full Self-Driving are trademarks of Tesla, Inc. Uber and Lyft are trademarks of their respective owners. All trademarks belong to their respective owners. News headlines in the ticker come from third-party publishers via Google News and are not endorsements. Cost planner figures are illustrative estimates, not quotes or official fares.</p>
+  <p class="credits"><strong>Photo credits:</strong> Tesla Cybercab by <a href="https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_-_San_Francisco_-_June_2026.jpg" target="_blank" rel="noopener">9yz</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>) &middot; Downtown Tampa skyline by <a href="https://commons.wikimedia.org/wiki/File:Downtown_Tampa,_Florida.jpg" target="_blank" rel="noopener">Cl&eacute;ment Bardot</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>) &middot; Clearwater Beach by <a href="https://commons.wikimedia.org/wiki/File:Clearwater_beach_-_panoramio.jpg" target="_blank" rel="noopener">Erwin Kreijne</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>) &middot; Sunshine Skyway Bridge by <a href="https://commons.wikimedia.org/wiki/File:Bob_Graham_Sunshine_Skyway_Bridge_(53457506015).jpg" target="_blank" rel="noopener">Joseph Gage</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>) &middot; Ybor City 7th Avenue by <a href="https://commons.wikimedia.org/wiki/File:La_7i%C3%A8me_Avenue_de_Ybor_City_%C3%A0_Tampa,_Floride._-_panoramio.jpg" target="_blank" rel="noopener">Richard Mc Neil</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>). Photos via Wikimedia Commons, resized and converted to WebP.</p>
   <ul class="footer-links"><li><a href="/privacy/">Privacy Notice</a></li><li><a href="mailto:hello@flcyberfleet.com">hello@flcyberfleet.com</a></li><li><a href="https://www.tesla.com/robotaxi" target="_blank" rel="noopener">Tesla Robotaxi</a></li></ul>
   <p class="copy">&copy; 2026 Florida Cyber Fleet, LLC &middot; Tampa Bay, Florida</p>
 </div></footer>
