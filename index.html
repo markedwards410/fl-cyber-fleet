@@ -43,17 +43,20 @@ img{max-width:100%;height:auto}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .ticker-meta{flex:none;display:none;align-items:center;padding:0 .9rem;color:#9fc3dc;font-size:.76rem;border-left:1px solid rgba(255,255,255,.12);white-space:nowrap}
 
-.site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);backdrop-filter:blur(8px)}
+.site-header .header-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0 .45rem}
 .brand{display:flex;align-items:center;gap:.75rem;color:var(--ink)}
 .brand:hover{text-decoration:none}
 .brand .mark{flex:none}
 .brand-name{font-weight:650;letter-spacing:.01em;font-size:1.02rem;display:block;line-height:1.2}
 .brand-domain{display:block;font-size:.76rem;color:var(--muted);letter-spacing:.06em}
-.nav{display:none;gap:1.1rem;font-size:.9rem}
-.nav a{color:#334155;font-weight:500}
-.nav a:hover{color:var(--teal-d)}
+.tab-bar{border-top:1px solid #eef4f9;background:#f8fbfd}
+.nav{display:flex;gap:.45rem;padding:.5rem 0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;padding:.38rem .78rem;border:1px solid var(--line);border-radius:999px;background:#ffffff;color:#1e3a52;font-size:.84rem;font-weight:600;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.nav a:hover,.nav a:focus-visible{background:#e0f4fa;border-color:var(--teal);color:var(--teal-d);text-decoration:none}
 .header-link{font-size:.9rem;color:var(--teal-d);white-space:nowrap;font-weight:600}
+section[id]{scroll-margin-top:112px}
 
 .hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 90% 0%,rgba(6,182,212,.16),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(251,191,36,.12),transparent 60%),linear-gradient(180deg,#eaf6fc 0%,#ffffff 100%)}
 .hero .wrap{position:relative;padding:2.5rem 0 2.75rem;display:grid;gap:2rem}
@@ -190,7 +193,6 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
  .photo-strip{grid-template-columns:repeat(2,1fr)}
 }
 @media (min-width:900px){
- .nav{display:flex}
  .cards,.corridors{grid-template-columns:repeat(3,1fr);gap:1.25rem}
  .spots{grid-template-columns:repeat(3,1fr)}
  .app-grid{grid-template-columns:repeat(4,1fr)}
@@ -230,11 +232,24 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
   <div class="ticker-meta" id="ticker-meta">Updated Dec 25, 2026</div>
 </div>
 
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="/" aria-label="Florida Cyber Fleet, LLC home"><svg class="mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6edf5"/><stop offset="1" stop-color="#8fa3b8"/></linearGradient></defs><rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#0b1626" stroke="url(#g)" stroke-width="1.5"/><path d="M10 31c6-1 9-4 12-9 3-5 7-8 16-8" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/><path d="M10 37c8-1 13-4 17-9 4-5 8-7 11-7" fill="none" stroke="#c3cfdb" stroke-width="2" stroke-linecap="round" opacity=".8"/><circle cx="38" cy="14" r="2.6" fill="#22d3ee"/></svg><span><span class="brand-name">Florida Cyber Fleet, LLC</span><span class="brand-domain">flcyberfleet.com</span></span></a>
-  <nav class="nav" aria-label="Sections"><a href="#ride">Ride</a><a href="#safety">Safety</a><a href="#calculator">Cost planner</a><a href="#guide">Things to do</a><a href="#roads">Roads</a><a href="#faq">FAQ</a></nav>
-  <a class="header-link" href="mailto:hello@flcyberfleet.com">Contact</a>
-</div></header>
+<header class="site-header">
+  <div class="wrap header-top">
+    <a class="brand" href="/" aria-label="Florida Cyber Fleet, LLC home"><svg class="mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" focusable="false"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6edf5"/><stop offset="1" stop-color="#8fa3b8"/></linearGradient></defs><rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="#0b1626" stroke="url(#g)" stroke-width="1.5"/><path d="M10 31c6-1 9-4 12-9 3-5 7-8 16-8" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/><path d="M10 37c8-1 13-4 17-9 4-5 8-7 11-7" fill="none" stroke="#c3cfdb" stroke-width="2" stroke-linecap="round" opacity=".8"/><circle cx="38" cy="14" r="2.6" fill="#22d3ee"/></svg><span><span class="brand-name">Florida Cyber Fleet, LLC</span><span class="brand-domain">flcyberfleet.com</span></span></a>
+    <a class="header-link" href="mailto:hello@flcyberfleet.com">Contact</a>
+  </div>
+  <div class="tab-bar"><div class="wrap">
+    <nav class="nav" aria-label="Page sections">
+      <a href="#ride">Ride &amp; App</a>
+      <a href="#safety">FSD Safety</a>
+      <a href="#calculator">Trip Cost</a>
+      <a href="#map">Tampa Map</a>
+      <a href="#guide">Things to Do</a>
+      <a href="#roads">Traffic &amp; Roads</a>
+      <a href="#faq">FAQ</a>
+      <a href="#partners">Partners</a>
+    </nav>
+  </div></div>
+</header>
 
 <main id="main">
 <section class="hero"><div class="wrap">
