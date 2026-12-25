@@ -1,0 +1,58 @@
+{
+  "report": "Tesla Full Self-Driving (Supervised) Vehicle Safety Report",
+  "report_url": "https://www.tesla.com/VehicleSafetyReport",
+  "scope": "North America, rolling 12 months",
+  "collision_metrics_update": "October 2026 (update first reported October 27, 2026)",
+  "checked": "2026-12-25",
+  "cumulative_fsd_miles_on_check": 19396424927,
+  "headline_multipliers_vs_us_average": {
+    "major_collisions_fewer": 9,
+    "minor_collisions_fewer": 7,
+    "off_highway_collisions_fewer": 6
+  },
+  "miles_per_major_collision": [
+    {
+      "label": "Tesla with FSD (Supervised)",
+      "miles": 6006200
+    },
+    {
+      "label": "Tesla driven manually, with active safety features",
+      "miles": 2031221
+    },
+    {
+      "label": "Tesla driven manually, without active safety features (pre-2014)",
+      "miles": 845915
+    },
+    {
+      "label": "Estimated U.S. average",
+      "miles": 660164
+    }
+  ],
+  "miles_per_minor_collision": [
+    {
+      "label": "Tesla with FSD (Supervised)",
+      "miles": 1760823
+    },
+    {
+      "label": "Tesla driven manually, with active safety features",
+      "miles": 685390
+    },
+    {
+      "label": "Estimated U.S. average",
+      "miles": 225322
+    }
+  ],
+  "rolling_window_fsd_miles": 9483790215,
+  "rolling_window_fsd_major_collisions": 1579,
+  "us_average_method": "Tesla estimates the U.S. average from FHWA vehicle miles traveled and NHTSA crash data (CISS for major collisions). It is an estimate, not a direct NHTSA statistic.",
+  "notes": [
+    "FSD (Supervised) requires an attentive driver ready to take over. These figures describe supervised use, not unsupervised Robotaxi operation.",
+    "Tesla counts every qualifying collision regardless of fault, and counts a collision as FSD-related if FSD was active at any point in the five seconds before impact.",
+    "Figures are Tesla telemetry and are not independently audited."
+  ],
+  "corroborating_sources": [
+    "https://driveteslacanada.ca/news/tesla-fsd-safety-report-major-collisions-6-million-miles/",
+    "https://www.tesla-mag.com/en/tesla-fsd-safety-report-major-collision-6-million-miles/",
+    "https://teslanorth.com/2026/10/27/fsd-supervised-6-million-miles-collision/"
+  ]
+}

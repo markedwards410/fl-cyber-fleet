@@ -1,0 +1,77 @@
+{
+  "updated_at": "2026-12-25T16:00:02Z",
+  "florida_status": [
+    {
+      "city": "Miami",
+      "status": "Live",
+      "detail": "Public driverless Tesla Robotaxi rides; Cybercab rides began Dec 10, 2026.",
+      "source": "https://robotaxireport.com/cities/miami/"
+    },
+    {
+      "city": "Tampa",
+      "status": "Live",
+      "detail": "Public driverless Tesla Robotaxi rides since Jul 21, 2026; 24-hour service since Nov 12, 2026.",
+      "source": "https://robotaxireport.com/cities/tampa/"
+    },
+    {
+      "city": "Orlando",
+      "status": "Live",
+      "detail": "Public driverless Tesla Robotaxi rides since Jul 21, 2026.",
+      "source": "https://robotaxireport.com/cities/tampa/"
+    }
+  ],
+  "status_checked": "2026-12-25",
+  "status_note": "Status compiled from public tracker pages and local reporting on Dec 25, 2026. Check the Tesla Robotaxi app for the current service area.",
+  "headlines": [
+    {
+      "title": "Tesla Robotaxi Throws Sparks on Bare Rim in Miami, Driver Unknown",
+      "source": "EVXL.co",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Kdkx4eXhhQUxaN09JLW9rTVVRYUdZYjd3cXIzbjM2WDVIYUVpRDJSVnpKVFhHeHlCUkRvVF9vRWxXbng2R2RWS2lzUXllMDRqdTktNDRXcnFoREY0U0Q0Ymg2UGdMUlBIc0gwQnpfSUgySVl4Q0w2aW5aY083S28?oc=5"
+    },
+    {
+      "title": "A Tesla Cybercab goes rogue in Miami Beach. Police got involved",
+      "source": "Tampa Bay Times",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHRMN2ZKWkhxdzNTUXNweTBIWERWMDN6NmVuS2t1N3ZVc0JkT2hKR1VrVVVObmJjd1BuS1c4LTdUZlgyaVByNllFS2F4UWZYSlV6VDdJQUExZl9fOFdIcGk5TUdjb0htZy12RnZCXzdIaElwTy1JV05iWl9mb3JLcUNYNTZhZ2JhUEFLT2NrYnJVUS1yNXQtUmd3cw?oc=5"
+    },
+    {
+      "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+      "source": "Electrek",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXF0ZnZidHpGSVUyQzhLNU4yVHNtSlphUDZFd09jSURaLWJnYi1yNmI0X2ZfWVBSMENwSzJJcUtaWlJnNnRLYlB3elE4N3VESXdqVnhZNzFLSDhNNzluMXR3QWcxS2c1UW1JUGZCR0V0bTRUUGdYaEJZNEFZVGZJS3lR?oc=5"
+    },
+    {
+      "title": "Rogue Tesla Cybercab Stopped by Bicyclist After Veering Onto Pedestrian Walkway in Florida",
+      "source": "AOL.com",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR29ya2Z1SnRkOG1XT1N6aWJCTy1LcXVfaUYxQU10NWVJc2o4dDBfVGkzUHlZbExlZkR0R212akpHZDhYMHJtZEc3V0pwNENsb0NiYjN6LVBPdHVBbzBaYmVHS2UxRUswcVBtekduMU9hRXVqV3RKbnh6U0kyVVNONnQzb0JHdEZQb2c?oc=5"
+    },
+    {
+      "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
+      "source": "NBC 6 South Florida",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUV4aWt6NDVIQW9fVlNkUXFkVFFmOExwRFdQRl85M015aFhZdmFjV2RPNGgtRTlxdHZJS2dJelR1cHJ5NmhUdF8wdHNPblhQS2MwR2NnYkJBTGQ0RkFSMUF6aFQ0LVFSc3lEY0pteEt2V3VONXhWZFNBLWhZVkNac0RDWV9PZFZjaXlyZGJQX3XSAZgBQVVfeXFMTVNmT0NTSHg2OHVsU3lkeXRtM2lpUHBYQVJDN1dRWXR5ZHJtTDBsQW1kVmx1UFhQeVg4SXptdkk3VW1GRE5VVlJGX0pCQVJLV0k4MnpIcHdvZHNMeVJsalF1OEhIRWlRTTE5aUprNmtHVEtnNDNWVUpFYkd4c3hZcnZPZTE4VXNBdU9pVzFzN0FNRXFxM2dOc2k?oc=5"
+    },
+    {
+      "title": "Tesla Cybercab causes scare after going off course",
+      "source": "NBC 6 South Florida",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDk2ZWRFY3ZVQWQxNnJXdVgwbTFxUDZnbVFsV2kwLTc2NzM5Y1FQSFFXajlOVElVUWx2N05wZTJrYkt6eGFIdFJhSmtvQUJaWXFQaUZkeG1KRS1JSmNsTFgwNHpQd3k5Y2JVaVBZQUhqM2pDNnJjLTdTemdqWmFsSnR1WTBLajZjZFB5Z0J0anp3MWUtUzhWMVdUeTI1SXhRMU9F0gGrAUFVX3lxTE81czU0V3h4SE1Tc0VGZ0NIOTlGTTU0V3JJMmtTd0l6TGNUcVp1SWZvSU9RWi1icTNzeU1uemJjNElCX1Z0QUJpYWkwLUZMNGRDWHJteXdEczVhSXotWmlOSFVwczdCeHh0ZmJ0cDA5WkVvbE5vMkxkQTczanRRVFBHT2ZzOUpNUWlaLVFUcHdHVThvalZaLU1NZzl1ZFV6UkFsaEtlYVNhSWZ5Zw?oc=5"
+    },
+    {
+      "title": "Tesla Cybercab Involved in Miami Crash, But Human Driver in Pickup to Blame",
+      "source": "Drive Tesla Canada",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4clVFMjNxbXRxTDJCM2FaRDdMLTBnMFE3bHBnbzdadk5WOGtpSHc1YV85U0xDUkFiVEZaQ1ZPcVF1emRtdHFWamlORHpray1jWnJ2VG1weV9yX25mREJ3dktUX1V1NEFLNWdKcVY2T1ZWRVR1Z1pzS1A2dEt4QQ?oc=5"
+    },
+    {
+      "title": "Tesla Cybercab Miami Rides Open to the Public",
+      "source": "finally offline",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3ZBdDRzUUJjWWZKNE9VcFlRc0VkSXM3ZTlSUEJVTUF5QUVUVndkNlBNNkRUbEN5U2hjRVZ2aXVQM2hHSmh6MURCd0JLZEVkdDR5TFNuSWQ0R2Z5Zkc2MVFUd0IyNXJrejdWcGJLenNRYTVjSy1yYm5rUHdVQ0JrVzJPSFh1RVI5RzQ5TGxOME9IWVFGWmVNMnNaMko?oc=5"
+    }
+  ],
+  "headline_source": "Google News RSS: \"Tesla Robotaxi\" OR \"Tesla Cybercab\" Florida",
+  "headline_source_url": "https://news.google.com/rss/search?q=%22Tesla+Robotaxi%22+OR+%22Tesla+Cybercab%22+Florida&hl=en-US&gl=US&ceid=US:en"
+}
