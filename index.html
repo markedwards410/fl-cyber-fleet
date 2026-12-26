@@ -214,6 +214,334 @@ h2{margin:0 0 .8rem;font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.01em;co
  .ticker-viewport{overflow:visible}
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://flcyberfleet.com/#organization",
+   "name": "Florida Cyber Fleet, LLC",
+   "url": "https://flcyberfleet.com/",
+   "email": "hello@flcyberfleet.com",
+   "description": "Independent pre-launch autonomous EV fleet operator based in Tampa Bay, Florida, preparing for professionally managed autonomous EV fleet operations. Not affiliated with, endorsed by, or sponsored by Tesla, Inc.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tampa Bay",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+   },
+   "areaServed": {
+    "@type": "Place",
+    "name": "Tampa Bay, Florida"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "partner inquiries",
+    "email": "hello@flcyberfleet.com"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://flcyberfleet.com/#website",
+   "url": "https://flcyberfleet.com/",
+   "name": "Florida Cyber Fleet, LLC",
+   "description": "Tampa Bay autonomous fleet hub from Florida Cyber Fleet, LLC: Tesla Robotaxi app links, Florida Robotaxi status, FSD (Supervised) safety data, a Tampa trip cost planner, local things to do, and a Tampa Bay traffic and crash corridor guide.",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://flcyberfleet.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://flcyberfleet.com/#faq",
+   "url": "https://flcyberfleet.com/#faq",
+   "isPartOf": {
+    "@id": "https://flcyberfleet.com/#website"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I book a Tesla Robotaxi ride?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Download the official Tesla Robotaxi app from the Apple App Store or Google Play and sign in with a Tesla Account. Enter your destination, review the fare and arrival estimate, and confirm. Florida Cyber Fleet, LLC does not take bookings."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know I’m getting in the right car?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tesla’s app instructions say to confirm the license plate on the vehicle matches the one shown in the app before you get in. Then fasten your seatbelt and tap “Start Ride” in the app or on the touchscreen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where can I ride in Tampa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The service area is shown in the Robotaxi app based on your location. Public reporting in October 2026 noted that Tesla’s Tampa zone did not yet include the Gulf beaches. Always check the app for current coverage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Florida allow driverless cars without a human driver?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Under Fla. Stat. § 316.85, a licensed human operator is not required to operate a fully autonomous vehicle, and a fully autonomous vehicle may operate in Florida whether or not a human operator is physically present. When engaged, the automated driving system is deemed the operator."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can cities add their own robotaxi rules?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The same statute says it is the Legislature’s intent to keep autonomous vehicle laws uniform statewide, and that local governments may not impose taxes, fees, for-hire vehicle requirements, or other requirements on autonomous vehicles or their operators. Airports and seaports may still charge reasonable fees and designate pickup and staging areas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Florida Cyber Fleet, LLC part of Tesla?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Florida Cyber Fleet, LLC is an independent Florida fleet operator and is not affiliated with, endorsed by, or sponsored by Tesla, Inc."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://flcyberfleet.com/#guide",
+   "name": "Fun things to do & top eats in Tampa Bay",
+   "url": "https://flcyberfleet.com/#guide",
+   "numberOfItems": 20,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Tampa Riverwalk",
+      "url": "https://thetampariverwalk.com/",
+      "description": "A waterfront path linking downtown parks, museums, and restaurants along the Hillsborough River.",
+      "areaServed": "Downtown"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Busch Gardens Tampa Bay",
+      "url": "https://buschgardens.com/tampa/",
+      "description": "Thrill rides, animal habitats, and seasonal events such as Christmas Town.",
+      "areaServed": "North Tampa"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "The Florida Aquarium",
+      "url": "https://www.flaquarium.org/",
+      "description": "Aquarium on Tampa’s waterfront in the Channelside district.",
+      "areaServed": "Channelside"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "ZooTampa at Lowry Park",
+      "url": "https://zootampa.org/",
+      "description": "Zoo with Florida wildlife, manatee care, and family exhibits.",
+      "areaServed": "North Tampa"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Armature Works",
+      "url": "https://www.armatureworks.com/",
+      "description": "Restored historic building on the Riverwalk with a food hall, restaurants, and event spaces.",
+      "areaServed": "Tampa Heights"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Restaurant",
+      "name": "Sparkman Wharf",
+      "url": "https://sparkmanwharf.com/",
+      "description": "Waterfront dining and gathering spot in Water Street Tampa with live music.",
+      "areaServed": "Water Street"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Restaurant",
+      "name": "Columbia Restaurant",
+      "url": "https://www.columbiarestaurant.com/",
+      "description": "Historic Spanish restaurant in Ybor City, with locations across Florida.",
+      "areaServed": "Ybor City"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Restaurant",
+      "name": "Bern’s Steak House",
+      "url": "https://bernssteakhouse.com/",
+      "description": "Long-running Tampa steak house.",
+      "areaServed": "South Tampa"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Restaurant",
+      "name": "Ulele",
+      "url": "https://ulele.com/",
+      "description": "Native-inspired lunch and dinner on Tampa’s Riverwalk.",
+      "areaServed": "Tampa Heights"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Restaurant",
+      "name": "Oxford Exchange",
+      "url": "https://www.oxfordexchange.com/",
+      "description": "Restaurant, bookstore, and gathering place in Hyde Park.",
+      "areaServed": "Hyde Park"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Hyde Park Village",
+      "url": "https://hydeparkvillage.com/",
+      "description": "Open-air district of local shops, restaurants, and fitness studios.",
+      "areaServed": "Hyde Park"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Bayshore Boulevard",
+      "url": "https://hcfl.gov/about-hillsborough/history/historical-hillsborough/historical-markers-of-hillsborough-bayshore-seawall",
+      "description": "Bayfront boulevard whose seawall supports what Hillsborough County describes as the longest continuous sidewalk in the United States.",
+      "areaServed": "South Tampa"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Curtis Hixon Waterfront Park",
+      "url": "https://www.tampa.gov/parks-and-recreation/featured-parks/curtis-hixon",
+      "description": "Downtown riverfront park with a great lawn, splash pads, and a playground; the city says it draws over one million people a year to special events.",
+      "areaServed": "Downtown"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Clearwater Beach",
+      "url": "https://www.myclearwater.com/Visit-Clearwater-Beach",
+      "description": "Gulf beach at the west end of Gulf-to-Bay Boulevard (SR 60), with Pier 60 and a nightly sunset celebration.",
+      "areaServed": "Pinellas County"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "The St. Pete Pier",
+      "url": "https://stpetepier.org/",
+      "description": "Waterfront pier district with restaurants, local shopping, public art, and events.",
+      "areaServed": "St. Petersburg"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "MOSI (Museum of Science & Innovation)",
+      "url": "https://mosi.org/",
+      "description": "Science museum on East Fowler Avenue with exhibits, camps, and a planetarium.",
+      "areaServed": "Near USF"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Adventure Island",
+      "url": "https://adventureisland.com/",
+      "description": "Tampa water park next to Busch Gardens.",
+      "areaServed": "North Tampa"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Tampa Bay History Center",
+      "url": "https://tampabayhistorycenter.org/",
+      "description": "Museum covering 12,000 years of Florida history, including Ybor City and the cigar industry.",
+      "areaServed": "Downtown / Channelside"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Straz Center",
+      "url": "https://www.strazcenter.org/",
+      "description": "Performing arts center on the downtown riverfront hosting Broadway tours, concerts, and opera.",
+      "areaServed": "Downtown"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "TouristAttraction",
+      "name": "Tampa Theatre",
+      "url": "https://www.tampatheatre.org/",
+      "description": "Historic non-profit movie palace showing films and hosting events.",
+      "areaServed": "Downtown"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

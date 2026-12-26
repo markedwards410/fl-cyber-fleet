@@ -1,0 +1,93 @@
+# Florida Cyber Fleet, LLC
+
+> Independent pre-launch autonomous EV fleet operator based in Tampa Bay, Florida, preparing for professionally managed autonomous EV fleet operations. The site explains how Tesla Robotaxi rides work, shares published Tesla FSD (Supervised) safety data, and offers a Tampa trip cost planner, a Tampa Bay things-to-do guide, and a Tampa Bay traffic and high-crash corridor guide.
+
+Florida Cyber Fleet, LLC is an independent pre-launch business. It is not affiliated with, endorsed by, or sponsored by Tesla, Inc. or any vehicle manufacturer. Tesla, Robotaxi, Cybercab, and Full Self-Driving are trademarks of Tesla, Inc. Florida Cyber Fleet, LLC does not take ride bookings on this site; all rides are booked in the official Tesla Robotaxi app. Cost planner figures are illustrative estimates, not quotes or official fares.
+
+## Ride with the Tesla Robotaxi App
+
+- [Tesla Robotaxi](https://www.tesla.com/robotaxi): how Robotaxi rides work, from hailing to drop-off
+- [Robotaxi App for iPhone & iPad](https://apps.apple.com/us/app/tesla-robotaxi/id6744257048): official Tesla, Inc. listing on the Apple App Store
+- [Robotaxi App for Android](https://play.google.com/store/apps/details?id=com.tesla.riders): official Tesla, Inc. listing on Google Play
+- [Tesla Cybercab](https://www.tesla.com/cybercab): Tesla's purpose-built two-seat autonomous vehicle
+- Booking flow: download the official Tesla Robotaxi app, sign in with a Tesla Account, enter a destination, review the fare and arrival estimate, and confirm. Before getting in, confirm the license plate matches the one shown in the app, fasten the seatbelt, and tap "Start Ride". The service area is shown in the app based on location.
+
+## Florida Robotaxi status
+
+- A daily ticker on the homepage shows Florida Robotaxi status for Miami, Tampa, and Orlando plus recent headlines. Status data: [ticker.json](https://flcyberfleet.com/data/ticker.json)
+
+## Tesla FSD (Supervised) vs. human driving (October 2026 report)
+
+From Tesla's official FSD (Supervised) Vehicle Safety Report, North America, rolling 12 months; collision-rate figures from the update first reported October 27, 2026. Checked December 25, 2026.
+
+- 9x fewer major collisions, 7x fewer minor collisions, and 6x fewer off-highway collisions than the estimated U.S. average
+- Miles per major collision: Tesla with FSD (Supervised) 6,006,200; Tesla driven manually with active safety features 2,031,221; Tesla driven manually without active safety features (pre-2014) 845,915; estimated U.S. average 660,164
+- Miles per minor collision: Tesla with FSD (Supervised) 1,760,823; Tesla driven manually with active safety features 685,390; estimated U.S. average 225,322
+- Context: FSD (Supervised) requires an attentive driver ready to take over, so these figures describe supervised use, not unsupervised Robotaxi driving. Tesla counts every qualifying collision regardless of fault. The U.S. average is Tesla's own estimate from FHWA and NHTSA data, and Tesla's figures are not independently audited.
+- Source: [Tesla Vehicle Safety Report](https://www.tesla.com/VehicleSafetyReport); data file: [safety.json](https://flcyberfleet.com/data/safety.json)
+- Section: [FSD safety tracker](https://flcyberfleet.com/#safety)
+
+## Tampa trip cost planner
+
+- [Tampa trip cost planner](https://flcyberfleet.com/#calculator): compare Robotaxi, Uber/Lyft, and driving your own car for one trip (one-way or round trip) or a full year. Presets include a TPA airport run, Downtown / Water Street night out, Ybor / Hyde Park, USF commute, and St. Pete / Clearwater beach trip. All rates are editable placeholders for comparison, not quoted prices.
+
+## Tampa Bay map
+
+- [Tampa Bay hotspot map](https://flcyberfleet.com/#map): illustrated map of TPA, Westshore, Downtown, Water Street / Channelside, Hyde Park / SoHo, Ybor City, Clearwater, St. Petersburg, and USF. Illustration only, not a service-area boundary.
+
+## Fun things to do & top eats in Tampa Bay
+
+- [Local guide](https://flcyberfleet.com/#guide): 20 well-known Tampa Bay attractions, restaurants, and waterfront spots, each linking to its official site.
+- Tampa Riverwalk: https://thetampariverwalk.com/
+- Busch Gardens Tampa Bay: https://buschgardens.com/tampa/
+- The Florida Aquarium: https://www.flaquarium.org/
+- ZooTampa at Lowry Park: https://zootampa.org/
+- Armature Works: https://www.armatureworks.com/
+- Sparkman Wharf: https://sparkmanwharf.com/
+- Columbia Restaurant: https://www.columbiarestaurant.com/
+- Bern's Steak House: https://bernssteakhouse.com/
+- Ulele: https://ulele.com/
+- Oxford Exchange: https://www.oxfordexchange.com/
+- Hyde Park Village: https://hydeparkvillage.com/
+- Bayshore Boulevard
+- Curtis Hixon Waterfront Park
+- Clearwater Beach
+- The St. Pete Pier: https://stpetepier.org/
+- MOSI (Museum of Science & Innovation): https://mosi.org/
+- Adventure Island: https://adventureisland.com/
+- Tampa Bay History Center: https://tampabayhistorycenter.org/
+- Straz Center: https://www.strazcenter.org/
+- Tampa Theatre: https://www.tampatheatre.org/
+
+## Tampa Bay heavy traffic & high-crash corridors
+
+- [Road safety guide](https://flcyberfleet.com/#roads): sourced from FDOT, NHTSA FARS compilations, City of Tampa Vision Zero, and Smart Growth America. Check live conditions on FL511 before a trip.
+- I-275 / I-4 interchange ("Malfunction Junction") in Downtown Tampa: FDOT is rebuilding it in a $227.5 million project scheduled to finish in spring 2027.
+- I-4 corridor from Tampa toward Orlando and Disney: a compilation of NHTSA FARS data counts 40 traffic deaths on I-4 within Hillsborough County over five years, and 152 on I-4 statewide.
+- I-275, Howard Frankland Bridge, and Westshore: FDOT's Westshore Interchange project (I-275 / SR 60 near TPA) started construction in January 2026.
+- City of Tampa High Injury Network includes Hillsborough Avenue, Busch Boulevard, Nebraska Avenue, Fowler Avenue, Dr. Martin Luther King Jr. Boulevard, Kennedy Boulevard, Florida Avenue, and Dale Mabry Highway.
+- US 19, SR 60, and US 92: in the same NHTSA FARS compilation, US 19 had 218 traffic deaths over five years, SR 60 had 77, and US 92 had 59.
+- Pedestrian safety: Smart Growth America's Dangerous by Design 2026 ranks the Tampa-St. Petersburg-Clearwater metro No. 8 of the 101 largest U.S. metros for pedestrian fatality rate.
+
+## FAQ & Florida autonomous vehicle law
+
+- [FAQ](https://flcyberfleet.com/#faq)
+- How do I book a Tesla Robotaxi ride? Download the official Tesla Robotaxi app and sign in with a Tesla Account. Enter your destination, review the fare and arrival estimate, and confirm. Florida Cyber Fleet, LLC does not take bookings.
+- Where can I ride in Tampa? The service area is shown in the Robotaxi app based on your location. Always check the app for current coverage.
+- Does Florida allow driverless cars without a human driver? Yes. Under Fla. Stat. section 316.85, a licensed human operator is not required to operate a fully autonomous vehicle, and a fully autonomous vehicle may operate in Florida whether or not a human operator is physically present.
+- Can cities add their own robotaxi rules? The statute keeps autonomous vehicle laws uniform statewide; local governments may not impose taxes, fees, for-hire vehicle requirements, or other requirements on autonomous vehicles or their operators. Airports and seaports may still charge reasonable fees and designate pickup and staging areas.
+- Is Florida Cyber Fleet, LLC part of Tesla? No. It is an independent Florida fleet operator.
+
+## For insurers & depot partners
+
+- [Insurers & depot partners](https://flcyberfleet.com/#partners): planning for a dedicated Tampa Bay depot, maintenance program, and charging setup; preparing underwriting documentation, operating procedures, and telematics monitoring. Florida requires on-demand autonomous vehicle networks to meet the insurance requirements in Fla. Stat. section 627.749.
+- Open to commercial auto insurers, lenders, depot and charging hosts, and fleet service partners.
+
+## Optional
+
+- [Privacy Notice](https://flcyberfleet.com/privacy/)
+
+## Contact
+
+- Email: hello@flcyberfleet.com
+- Sitemap: https://flcyberfleet.com/sitemap.xml
