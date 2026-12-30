@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:08:34Z",
+  "updated_at": "2026-12-30T12:49:21Z",
   "florida_status": [
     {
       "city": "Miami",
@@ -23,6 +23,12 @@
   "status_checked": "2026-12-25",
   "status_note": "Status compiled from public tracker pages and local reporting on Dec 25, 2026. Check the Tesla Robotaxi app for the current service area.",
   "headlines": [
+    {
+      "title": "Man takes a driverless Tesla Cybercab in Florida, then police pull it over and the officer is stumped: ‘I honestly don’t know how this works’",
+      "source": "Yahoo",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmhodFBKcExaR0FRU3BaRDM2XzZPV3NKaGpIRnk0VzJIOUlhZE1YV0tBamJLTjRtSXE3YnkzQW5OcWJKaFN4am9qNkVDVVk3SWFKQkxKM1JYa0pmN3lWbVp3WloyQTl3QmNvX1hxVWJzSTNYM2RpTzdTNGlVT1l1M0p3OEtjTk5YMjJDY0FNOWNybGs?oc=5"
+    },
     {
       "title": "Tesla Robotaxi Throws Sparks on Bare Rim in Miami, Driver Unknown",
       "source": "EVXL.co",
@@ -60,16 +66,10 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4clVFMjNxbXRxTDJCM2FaRDdMLTBnMFE3bHBnbzdadk5WOGtpSHc1YV85U0xDUkFiVEZaQ1ZPcVF1emRtdHFWamlORHpray1jWnJ2VG1weV9yX25mREJ3dktUX1V1NEFLNWdKcVY2T1ZWRVR1Z1pzS1A2dEt4QQ?oc=5"
     },
     {
-      "title": "Tesla Cybercab Miami: $5 Rides During an Open Federal Audit",
-      "source": "The Auto Wire",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0M3WmlfZHRSOXExT2lRVzFlWmg4Y1VNOHV6VUh0Q2U2MGJqN2hsQ1lwZDZIYXo1RmVKUmpZUHNyM0tsa0JoRThyTExJZEpRZko0TmM4V2VPS2FTS0RCNFRhTFU1SWhsNmR3elJYclZzMzc5VXptakZYcTZKUmtfQlVLT0JJc1NPYWtEUEJGMFcyWE5hSl96VGYwaVdCSEU?oc=5"
-    },
-    {
-      "title": "Tesla Launches Driverless Cybercab Rides In Miami",
-      "source": "InsideEVs",
+      "title": "Tesla launches Cybercab robotaxi service in Miami",
+      "source": "Mashable",
       "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTjdiMktVUnM2WFc5bWxZLTZmaDhkeWRsQ01Hd3N0c2NMV1d3THFoWXcwZ18wMDl2NHA1VTdxV1p4Q2hXWHZFRVFUUmdmYTQ4SExJbUNrQUtYUQ?oc=5"
     }
   ],
   "headline_source": "Google News RSS: \"Tesla Robotaxi\" OR \"Tesla Cybercab\" Florida",
