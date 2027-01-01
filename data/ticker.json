@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:50:20Z",
+  "updated_at": "2027-01-01T12:48:50Z",
   "florida_status": [
     {
       "city": "Miami",
@@ -24,16 +24,22 @@
   "status_note": "Status compiled from public tracker pages and local reporting on Dec 25, 2026. Check the Tesla Robotaxi app for the current service area.",
   "headlines": [
     {
+      "title": "Have you seen it? Tesla Robotaxi spotted around Jacksonville, but no official launch date announced",
+      "source": "News4JAX",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWkhhaGhSUGVycDhRM3NlNGhyd21HSXhYSkpSZ3lEMTF1YUVnVzE0LXRMRG5WMWJxY205Z3VkRzZKbmtuZGY2cHVRZlQzbmpUX3g5X3hWUUI0Z1ZQbEo2SEJLY1lTQ1ZTOTJzMVdDVXZaMVRtWnh5Z1V0QjlQWDlZcFF6ZnFOM2pZemRCQUR6SkZiQmtvTlVLLV9NOXQxaXdXTUI3S1k2WG1sZDRrLVd6VXAxWnF3bHdHU0FpaFd0Y0JILXpQNUJsWWpxb2RRVHV5WDZTQ0FBRDlTS2ZiYlE?oc=5"
+    },
+    {
+      "title": "Florida police officer pulls over a Tesla Cybercab with no driver, then the passenger asks how this works and he admits: ‘I don’t know’",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNM2FWZjFoa25SbGpWMDBHWm9QbTlMbDBuS3NwWC1YRWo2MlluZkNFVlp1SFhiSzh0dFpVTE1SbXlfaER2VFZGTDlHa2dmdHVfdXdFaTZqUEpFdVA4RE0zMnNLQnQyOGYtSTBCd2RPaWZacnJKcU9kRHFlRjN4N0Z0R2JMdXlIVG9sOHdQU1BlV3U3aXcxa2VhTXQ2UFFHaFNzdEtIZk1ZMkgxSUZOdWwwWWZUWmtFT0RDWEgyOG03a0hJLWJzQXhVUWRmQ3BqZXNGZzRxMzhjZFBucEpna3Vua2xnQlQycWRYOWZXQjRWXzlGLVhGLU1US2JJSmktSzZ3blhRbUVWSWtOQnRxa0JtZ01tZUVLTVFFSHhEekln?oc=5"
+    },
+    {
       "title": "Man takes a driverless Tesla Cybercab in Florida, then police pull it over and the officer is stumped: ‘I honestly don’t know how this works’",
       "source": "Yahoo",
       "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmhodFBKcExaR0FRU3BaRDM2XzZPV3NKaGpIRnk0VzJIOUlhZE1YV0tBamJLTjRtSXE3YnkzQW5OcWJKaFN4am9qNkVDVVk3SWFKQkxKM1JYa0pmN3lWbVp3WloyQTl3QmNvX1hxVWJzSTNYM2RpTzdTNGlVT1l1M0p3OEtjTk5YMjJDY0FNOWNybGs?oc=5"
-    },
-    {
-      "title": "Tesla Robotaxi Throws Sparks on Bare Rim in Miami, Driver Unknown",
-      "source": "EVXL.co",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Kdkx4eXhhQUxaN09JLW9rTVVRYUdZYjd3cXIzbjM2WDVIYUVpRDJSVnpKVFhHeHlCUkRvVF9vRWxXbng2R2RWS2lzUXllMDRqdTktNDRXcnFoREY0U0Q0Ymg2UGdMUlBIc0gwQnpfSUgySVl4Q0w2aW5aY083S28?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmFaWHNVV2VPblBKcWttWlFENmhUdnNBaWtmOVgwMUdpM3FuM2RScFBXMWlMVm9RNU56clRZc1lhRi12bURvQkZDa3JXckpOd21LZks3MDEzR1RzeXN6QVZBZjJfN3gtNkJmUFdaMkd4aTdNSWVtTk9Uc3A2bkZLLTdyUGFtNTVCU0lJNVUyclhlTW1xdmphUDM4QVl4NDF1V005ck9hVEcyYXVTckhnazR2VXhuejZRWnhhYmZwNmdmZEF6TFpnQ1JWbWRkMEU5bVdNTW93?oc=5"
     },
     {
       "title": "A Tesla Cybercab goes rogue in Miami Beach. Police got involved",
@@ -64,12 +70,6 @@
       "source": "Drive Tesla Canada",
       "date": "2026-12-14",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4clVFMjNxbXRxTDJCM2FaRDdMLTBnMFE3bHBnbzdadk5WOGtpSHc1YV85U0xDUkFiVEZaQ1ZPcVF1emRtdHFWamlORHpray1jWnJ2VG1weV9yX25mREJ3dktUX1V1NEFLNWdKcVY2T1ZWRVR1Z1pzS1A2dEt4QQ?oc=5"
-    },
-    {
-      "title": "Tesla Launches Driverless Cybercab Rides In Miami",
-      "source": "InsideEVs",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA?oc=5"
     }
   ],
   "headline_source": "Google News RSS: \"Tesla Robotaxi\" OR \"Tesla Cybercab\" Florida",
